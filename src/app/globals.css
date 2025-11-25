@@ -1,0 +1,47 @@
+@import "tailwindcss";
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: #0b1020;
+  color: #e6e9f5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: "ss01", "ss02", "cv01", "cv02";
+}
+
+/* Scrollbar bonita */
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-thumb {
+  background: #2a3160;
+  border-radius: 999px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* React Flow base tweaks (sin @apply) */
+.react-flow__pane {
+  background: #171c3f; /* panelSoft */
+}
+
+.react-flow__controls button {
+  background: #121735; /* panel */
+  border: 1px solid #2a3160; /* border */
+  color: #e6e9f5; /* text */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); /* shadow-soft */
+}
+
+.react-flow__minimap {
+  background: #121735; /* panel */
+  border: 1px solid #2a3160; /* border */
+}
